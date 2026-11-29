@@ -58,7 +58,9 @@ final class AppSettings {
 
     /// Volume du petit "tok".
     var soundVolume: Int {
-        didSet { defaults.set(soundVolume, forKey: Key.soundVolume) }
+        didSet { defaults.set(soundVolume, forKey: Key.soundVolume)
+        ClickSound.play()
+        }
     }
 
     private init() {
